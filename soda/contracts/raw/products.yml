@@ -1,0 +1,54 @@
+dataset: retail_pg/retail/raw/products
+
+columns:
+  - name: product_id
+    data_type: integer
+    checks:
+      - missing:
+          name: product_id is never null
+          attributes:
+            owner: catalogue team
+            purpose: primary key of the product list
+            severity: critical
+      - duplicate:
+          name: product_id is unique
+          attributes:
+            owner: catalogue team
+            purpose: a duplicated key would fan out joins from order lines
+            severity: critical
+  - name: sku
+    data_type: character varying
+    checks:
+      - duplicate:
+          name: sku is unique
+          attributes:
+            owner: catalogue team
+            purpose: the SKU is the business key used by warehouse and finance
+            severity: high
+  - name: category
+    data_type: character varying
+    checks:
+      - invalid:
+          name: category is in the agreed list
+          valid_values: [apparel, footwear, accessories, home, beauty]
+          attributes:
+            owner: catalogue team
+            purpose: category reporting would show an unlabelled bucket
+            severity: medium
+  - name: unit_price
+    data_type: numeric
+    checks:
+      - missing:
+          name: every product has a price
+          attributes:
+            owner: catalogue team
+            purpose: price is required to value order lines
+            severity: high
+
+checks:
+  - schema:
+      name: products schema matches the contract
+      attributes:
+        owner: data engineering
+        purpose: catch structural changes before dbt runs
+        severity: critical

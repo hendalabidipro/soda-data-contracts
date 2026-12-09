@@ -1,0 +1,72 @@
+dataset: retail_pg/retail/marts/fct_orders
+
+columns:
+  - name: order_id
+    checks:
+      - missing:
+          name: fct_orders order_id is never null
+          attributes:
+            owner: data engineering
+            purpose: grain of the fact table
+            severity: critical
+      - duplicate:
+          name: fct_orders has one row per order
+          attributes:
+            owner: data engineering
+            purpose: a fan-out in the join would double-count revenue
+            severity: critical
+  - name: order_amount
+    checks:
+      - invalid:
+          name: order_amount is not negative
+          valid_min: 0
+          attributes:
+            owner: finance data team
+            purpose: a negative amount means a line-level defect reached the mart
+            severity: high
+
+checks:
+  - metric:
+      qualifier: order_count
+      name: "reconciliation: order count source = target"
+      query: |
+        select abs(
+            (select count(distinct order_id) from raw.orders)
+          - (select count(*) from marts.fct_orders)
+        )
+      threshold:
+        must_be: 0
+      attributes:
+        owner: data engineering
+        purpose: every source order must land exactly once in the target
+        severity: critical
+
+  - metric:
+      qualifier: line_count
+      name: "reconciliation: order line count source = target"
+      query: |
+        select abs(
+            (select count(*) from raw.order_items)
+          - (select coalesce(sum(item_count), 0) from marts.fct_orders)
+        )
+      threshold:
+        must_be: 0
+      attributes:
+        owner: data engineering
+        purpose: no order line may be dropped by the join to orders
+        severity: high
+
+  - metric:
+      qualifier: amount
+      name: "reconciliation: total amount source = target (to the cent)"
+      query: |
+        select abs(
+            (select coalesce(sum(quantity * unit_price), 0) from raw.order_items)
+          - (select coalesce(sum(order_amount), 0) from marts.fct_orders)
+        )
+      threshold:
+        must_be_less_than: 0.01
+      attributes:
+        owner: finance data team
+        purpose: revenue in the mart must match the source to the cent
+        severity: critical

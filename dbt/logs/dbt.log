@@ -1,0 +1,1309 @@
+[0m11:35:02.910361 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c36dd30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10da77610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10da77890>]}
+
+
+============================== 11:35:02.914330 | e14e8a3e-a6a8-4cbe-8f4d-24dc6f7e348a ==============================
+[0m11:35:02.914330 [info ] [MainThread]: Running with dbt=1.12.8
+[0m11:35:02.914798 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'send_anonymous_usage_stats': 'True', 'maximum_seed_size_mib': '1', 'empty': 'False', 'fail_fast': 'False', 'static_parser': 'True', 'target_path': 'None', 'indirect_selection': 'eager', 'use_colors': 'True', 'version_check': 'True', 'write_json': 'True', 'printer_width': '80', 'partial_parse': 'True', 'hints_enabled': 'True', 'no_print': 'None', 'profiles_dir': '.', 'debug': 'False', 'invocation_command': 'dbt build --profiles-dir .', 'log_format': 'default', 'warn_error': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'log_path': '/Users/hlabidi/soda-data-contracts/dbt/logs', 'log_cache_events': 'False', 'use_experimental_parser': 'False'}
+[0m11:35:03.042151 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'e14e8a3e-a6a8-4cbe-8f4d-24dc6f7e348a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c8429e0>]}
+[0m11:35:03.077327 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'e14e8a3e-a6a8-4cbe-8f4d-24dc6f7e348a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10db53bd0>]}
+[0m11:35:03.078334 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m11:35:03.133912 [debug] [MainThread]: checksum: b2a552ac7b88b710c6da5c996f0c9f43b9854466400d457a3a8fabad643a5d4f, vars: {}, profile: retail, target: postgres, version: 1.12.8
+[0m11:35:03.134395 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m11:35:03.134589 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'e14e8a3e-a6a8-4cbe-8f4d-24dc6f7e348a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dae1b50>]}
+[0m11:35:03.863621 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'e14e8a3e-a6a8-4cbe-8f4d-24dc6f7e348a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10daec320>]}
+[0m11:35:03.917151 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/hlabidi/soda-data-contracts/dbt/target/manifest.json
+[0m11:35:03.918745 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/hlabidi/soda-data-contracts/dbt/target/semantic_manifest.json
+[0m11:35:03.949432 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/hlabidi/soda-data-contracts/dbt/target/osi_document.json
+[0m11:35:04.056853 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'e14e8a3e-a6a8-4cbe-8f4d-24dc6f7e348a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ecd04b0>]}
+[0m11:35:04.057270 [info ] [MainThread]: Found 6 models, 4 data tests, 4 sources, 481 macros
+[0m11:35:04.058807 [info ] [MainThread]: 
+[0m11:35:04.059012 [info ] [MainThread]: Concurrency: 4 threads (target='postgres')
+[0m11:35:04.059159 [info ] [MainThread]: 
+[0m11:35:04.059475 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m11:35:04.061681 [debug] [ThreadPool]: Acquiring new postgres connection 'list_retail'
+[0m11:35:04.061985 [debug] [ThreadPool]: Acquiring new postgres connection 'list_retail'
+[0m11:35:04.114947 [debug] [ThreadPool]: Using postgres connection "list_retail"
+[0m11:35:04.115356 [debug] [ThreadPool]: Using postgres connection "list_retail"
+[0m11:35:04.115558 [debug] [ThreadPool]: On list_retail: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "connection_name": "list_retail"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m11:35:04.115759 [debug] [ThreadPool]: On list_retail: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "connection_name": "list_retail"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m11:35:04.115923 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:35:04.116071 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:35:04.250960 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.135 seconds
+[0m11:35:04.251250 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.135 seconds
+[0m11:35:04.252082 [debug] [ThreadPool]: On list_retail: Close
+[0m11:35:04.252688 [debug] [ThreadPool]: On list_retail: Close
+[0m11:35:04.253172 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_retail, now create_retail_staging)
+[0m11:35:04.253394 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_retail, now create_retail_marts)
+[0m11:35:04.253703 [debug] [ThreadPool]: Creating schema "database: "retail"
+schema: "staging"
+"
+[0m11:35:04.253995 [debug] [ThreadPool]: Creating schema "database: "retail"
+schema: "marts"
+"
+[0m11:35:04.256684 [debug] [ThreadPool]: Using postgres connection "create_retail_staging"
+[0m11:35:04.257465 [debug] [ThreadPool]: Using postgres connection "create_retail_marts"
+[0m11:35:04.257806 [debug] [ThreadPool]: On create_retail_staging: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "connection_name": "create_retail_staging"} */
+create schema if not exists "staging"
+[0m11:35:04.257997 [debug] [ThreadPool]: On create_retail_marts: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "connection_name": "create_retail_marts"} */
+create schema if not exists "marts"
+[0m11:35:04.258238 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m11:35:04.258972 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m11:35:04.271135 [debug] [ThreadPool]: SQL status: CREATE SCHEMA in 0.013 seconds
+[0m11:35:04.271409 [debug] [ThreadPool]: SQL status: CREATE SCHEMA in 0.013 seconds
+[0m11:35:04.272056 [debug] [ThreadPool]: On create_retail_staging: COMMIT
+[0m11:35:04.272540 [debug] [ThreadPool]: On create_retail_marts: COMMIT
+[0m11:35:04.272734 [debug] [ThreadPool]: Using postgres connection "create_retail_staging"
+[0m11:35:04.272937 [debug] [ThreadPool]: Using postgres connection "create_retail_marts"
+[0m11:35:04.273128 [debug] [ThreadPool]: On create_retail_staging: COMMIT
+[0m11:35:04.273283 [debug] [ThreadPool]: On create_retail_marts: COMMIT
+[0m11:35:04.275242 [debug] [ThreadPool]: SQL status: COMMIT in 0.002 seconds
+[0m11:35:04.275407 [debug] [ThreadPool]: SQL status: COMMIT in 0.002 seconds
+[0m11:35:04.275560 [debug] [ThreadPool]: On create_retail_staging: Close
+[0m11:35:04.275714 [debug] [ThreadPool]: On create_retail_marts: Close
+[0m11:35:04.276916 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_retail_staging, now list_retail_staging)
+[0m11:35:04.280001 [debug] [ThreadPool]: Using postgres connection "list_retail_staging"
+[0m11:35:04.280278 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_retail_marts, now list_retail_marts)
+[0m11:35:04.280456 [debug] [ThreadPool]: On list_retail_staging: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "connection_name": "list_retail_staging"} */
+select
+      'retail' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'staging'
+    union all
+    select
+      'retail' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'staging'
+    union all
+    select
+      'retail' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'staging'
+    union all
+    select distinct
+     'retail' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'staging'
+  
+[0m11:35:04.281039 [debug] [ThreadPool]: Using postgres connection "list_retail_marts"
+[0m11:35:04.281215 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m11:35:04.281388 [debug] [ThreadPool]: On list_retail_marts: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "connection_name": "list_retail_marts"} */
+select
+      'retail' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'marts'
+    union all
+    select
+      'retail' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'marts'
+    union all
+    select
+      'retail' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'marts'
+    union all
+    select distinct
+     'retail' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'marts'
+  
+[0m11:35:04.281607 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m11:35:04.327577 [debug] [ThreadPool]: SQL status: SELECT 0 in 0.046 seconds
+[0m11:35:04.327905 [debug] [ThreadPool]: SQL status: SELECT 0 in 0.047 seconds
+[0m11:35:04.328786 [debug] [ThreadPool]: On list_retail_marts: ROLLBACK
+[0m11:35:04.329516 [debug] [ThreadPool]: On list_retail_staging: ROLLBACK
+[0m11:35:04.330226 [debug] [ThreadPool]: On list_retail_staging: Close
+[0m11:35:04.330456 [debug] [ThreadPool]: On list_retail_marts: Close
+[0m11:35:04.333095 [debug] [MainThread]: Using postgres connection "master"
+[0m11:35:04.333428 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m11:35:04.333676 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:35:04.348624 [debug] [MainThread]: SQL status: SELECT 0 in 0.015 seconds
+[0m11:35:04.349519 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'e14e8a3e-a6a8-4cbe-8f4d-24dc6f7e348a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f8ac050>]}
+[0m11:35:04.349823 [debug] [MainThread]: On master: ROLLBACK
+[0m11:35:04.350273 [debug] [MainThread]: On master: COMMIT
+[0m11:35:04.350458 [debug] [MainThread]: Using postgres connection "master"
+[0m11:35:04.350607 [debug] [MainThread]: On master: COMMIT
+[0m11:35:04.351216 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m11:35:04.351445 [debug] [MainThread]: On master: Close
+[0m11:35:04.355659 [debug] [Thread-3 (]: Began running node model.retail.stg_orders
+[0m11:35:04.355997 [debug] [Thread-1 (]: Began running node model.retail.stg_customers
+[0m11:35:04.356233 [debug] [Thread-4 (]: Began running node model.retail.stg_products
+[0m11:35:04.357385 [debug] [Thread-2 (]: Began running node model.retail.stg_order_items
+[0m11:35:04.357960 [info ] [Thread-3 (]: 3 of 10 START sql view model staging.stg_orders ................................ [RUN]
+[0m11:35:04.358314 [info ] [Thread-1 (]: 1 of 10 START sql view model staging.stg_customers ............................. [RUN]
+[0m11:35:04.358617 [info ] [Thread-4 (]: 4 of 10 START sql view model staging.stg_products .............................. [RUN]
+[0m11:35:04.358912 [info ] [Thread-2 (]: 2 of 10 START sql view model staging.stg_order_items ........................... [RUN]
+[0m11:35:04.359275 [debug] [Thread-3 (]: Acquiring new postgres connection 'model.retail.stg_orders'
+[0m11:35:04.359544 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_retail_staging, now model.retail.stg_customers)
+[0m11:35:04.359954 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.retail.stg_products'
+[0m11:35:04.360193 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_retail_marts, now model.retail.stg_order_items)
+[0m11:35:04.360415 [debug] [Thread-3 (]: Began compiling node model.retail.stg_orders
+[0m11:35:04.360607 [debug] [Thread-1 (]: Began compiling node model.retail.stg_customers
+[0m11:35:04.360781 [debug] [Thread-4 (]: Began compiling node model.retail.stg_products
+[0m11:35:04.360951 [debug] [Thread-2 (]: Began compiling node model.retail.stg_order_items
+[0m11:35:04.364578 [debug] [Thread-3 (]: Writing injected SQL for node "model.retail.stg_orders"
+[0m11:35:04.365547 [debug] [Thread-1 (]: Writing injected SQL for node "model.retail.stg_customers"
+[0m11:35:04.366372 [debug] [Thread-4 (]: Writing injected SQL for node "model.retail.stg_products"
+[0m11:35:04.367247 [debug] [Thread-2 (]: Writing injected SQL for node "model.retail.stg_order_items"
+[0m11:35:04.367927 [debug] [Thread-2 (]: Began executing node model.retail.stg_order_items
+[0m11:35:04.368116 [debug] [Thread-4 (]: Began executing node model.retail.stg_products
+[0m11:35:04.375182 [debug] [Thread-1 (]: Began executing node model.retail.stg_customers
+[0m11:35:04.390716 [debug] [Thread-4 (]: Writing runtime sql for node "model.retail.stg_products"
+[0m11:35:04.391726 [debug] [Thread-2 (]: Writing runtime sql for node "model.retail.stg_order_items"
+[0m11:35:04.393592 [debug] [Thread-1 (]: Writing runtime sql for node "model.retail.stg_customers"
+[0m11:35:04.393817 [debug] [Thread-3 (]: Began executing node model.retail.stg_orders
+[0m11:35:04.397114 [debug] [Thread-3 (]: Writing runtime sql for node "model.retail.stg_orders"
+[0m11:35:04.397681 [debug] [Thread-4 (]: Using postgres connection "model.retail.stg_products"
+[0m11:35:04.397883 [debug] [Thread-2 (]: Using postgres connection "model.retail.stg_order_items"
+[0m11:35:04.398071 [debug] [Thread-1 (]: Using postgres connection "model.retail.stg_customers"
+[0m11:35:04.398233 [debug] [Thread-3 (]: Using postgres connection "model.retail.stg_orders"
+[0m11:35:04.398395 [debug] [Thread-4 (]: On model.retail.stg_products: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_products"} */
+
+  create view "retail"."staging"."stg_products__dbt_tmp"
+    
+    
+  as (
+    select product_id, sku, category, unit_price
+from "retail"."raw"."products"
+  );
+[0m11:35:04.398562 [debug] [Thread-2 (]: On model.retail.stg_order_items: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_order_items"} */
+
+  create view "retail"."staging"."stg_order_items__dbt_tmp"
+    
+    
+  as (
+    select
+    order_item_id,
+    order_id,
+    product_id,
+    quantity,
+    unit_price,
+    quantity * unit_price as line_amount
+from "retail"."raw"."order_items"
+  );
+[0m11:35:04.398730 [debug] [Thread-1 (]: On model.retail.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_customers"} */
+
+  create view "retail"."staging"."stg_customers__dbt_tmp"
+    
+    
+  as (
+    select
+    customer_id,
+    lower(trim(email))  as email,
+    upper(country_code) as country_code,
+    created_at
+from "retail"."raw"."customers"
+  );
+[0m11:35:04.398890 [debug] [Thread-3 (]: On model.retail.stg_orders: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_orders"} */
+
+  create view "retail"."staging"."stg_orders__dbt_tmp"
+    
+    
+  as (
+    select order_id, customer_id, order_status, currency, ordered_at, loaded_at
+from "retail"."raw"."orders"
+  );
+[0m11:35:04.399042 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m11:35:04.399187 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m11:35:04.399356 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:35:04.399540 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m11:35:04.420765 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 0.021 seconds
+[0m11:35:04.421056 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.022 seconds
+[0m11:35:04.424179 [debug] [Thread-2 (]: Using postgres connection "model.retail.stg_order_items"
+[0m11:35:04.425785 [debug] [Thread-1 (]: Using postgres connection "model.retail.stg_customers"
+[0m11:35:04.426086 [debug] [Thread-3 (]: SQL status: CREATE VIEW in 0.027 seconds
+[0m11:35:04.426263 [debug] [Thread-4 (]: SQL status: CREATE VIEW in 0.027 seconds
+[0m11:35:04.426528 [debug] [Thread-2 (]: On model.retail.stg_order_items: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_order_items"} */
+alter table "retail"."staging"."stg_order_items__dbt_tmp" rename to "stg_order_items"
+[0m11:35:04.426741 [debug] [Thread-1 (]: On model.retail.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_customers"} */
+alter table "retail"."staging"."stg_customers__dbt_tmp" rename to "stg_customers"
+[0m11:35:04.427826 [debug] [Thread-3 (]: Using postgres connection "model.retail.stg_orders"
+[0m11:35:04.428692 [debug] [Thread-4 (]: Using postgres connection "model.retail.stg_products"
+[0m11:35:04.428942 [debug] [Thread-3 (]: On model.retail.stg_orders: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_orders"} */
+alter table "retail"."staging"."stg_orders__dbt_tmp" rename to "stg_orders"
+[0m11:35:04.429151 [debug] [Thread-4 (]: On model.retail.stg_products: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_products"} */
+alter table "retail"."staging"."stg_products__dbt_tmp" rename to "stg_products"
+[0m11:35:04.429911 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m11:35:04.430092 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m11:35:04.430252 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m11:35:04.436609 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.008 seconds
+[0m11:35:04.441283 [debug] [Thread-4 (]: On model.retail.stg_products: COMMIT
+[0m11:35:04.442265 [debug] [Thread-2 (]: On model.retail.stg_order_items: COMMIT
+[0m11:35:04.442974 [debug] [Thread-3 (]: On model.retail.stg_orders: COMMIT
+[0m11:35:04.443708 [debug] [Thread-1 (]: On model.retail.stg_customers: COMMIT
+[0m11:35:04.443923 [debug] [Thread-4 (]: Using postgres connection "model.retail.stg_products"
+[0m11:35:04.444465 [debug] [Thread-2 (]: Using postgres connection "model.retail.stg_order_items"
+[0m11:35:04.444642 [debug] [Thread-3 (]: Using postgres connection "model.retail.stg_orders"
+[0m11:35:04.444808 [debug] [Thread-1 (]: Using postgres connection "model.retail.stg_customers"
+[0m11:35:04.444958 [debug] [Thread-4 (]: On model.retail.stg_products: COMMIT
+[0m11:35:04.445110 [debug] [Thread-2 (]: On model.retail.stg_order_items: COMMIT
+[0m11:35:04.445254 [debug] [Thread-3 (]: On model.retail.stg_orders: COMMIT
+[0m11:35:04.445395 [debug] [Thread-1 (]: On model.retail.stg_customers: COMMIT
+[0m11:35:04.447205 [debug] [Thread-1 (]: SQL status: COMMIT in 0.002 seconds
+[0m11:35:04.447407 [debug] [Thread-2 (]: SQL status: COMMIT in 0.002 seconds
+[0m11:35:04.447566 [debug] [Thread-4 (]: SQL status: COMMIT in 0.002 seconds
+[0m11:35:04.450378 [debug] [Thread-1 (]: Applying DROP to: "retail"."staging"."stg_customers__dbt_backup"
+[0m11:35:04.450599 [debug] [Thread-3 (]: SQL status: COMMIT in 0.005 seconds
+[0m11:35:04.451287 [debug] [Thread-2 (]: Applying DROP to: "retail"."staging"."stg_order_items__dbt_backup"
+[0m11:35:04.451954 [debug] [Thread-4 (]: Applying DROP to: "retail"."staging"."stg_products__dbt_backup"
+[0m11:35:04.455431 [debug] [Thread-1 (]: Using postgres connection "model.retail.stg_customers"
+[0m11:35:04.457358 [debug] [Thread-3 (]: Applying DROP to: "retail"."staging"."stg_orders__dbt_backup"
+[0m11:35:04.457892 [debug] [Thread-2 (]: Using postgres connection "model.retail.stg_order_items"
+[0m11:35:04.458218 [debug] [Thread-4 (]: Using postgres connection "model.retail.stg_products"
+[0m11:35:04.458444 [debug] [Thread-1 (]: On model.retail.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_customers"} */
+drop view if exists "retail"."staging"."stg_customers__dbt_backup" cascade
+[0m11:35:04.458727 [debug] [Thread-3 (]: Using postgres connection "model.retail.stg_orders"
+[0m11:35:04.458953 [debug] [Thread-2 (]: On model.retail.stg_order_items: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_order_items"} */
+drop view if exists "retail"."staging"."stg_order_items__dbt_backup" cascade
+[0m11:35:04.459159 [debug] [Thread-4 (]: On model.retail.stg_products: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_products"} */
+drop view if exists "retail"."staging"."stg_products__dbt_backup" cascade
+[0m11:35:04.459377 [debug] [Thread-3 (]: On model.retail.stg_orders: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_orders"} */
+drop view if exists "retail"."staging"."stg_orders__dbt_backup" cascade
+[0m11:35:04.461031 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.001 seconds
+[0m11:35:04.461369 [debug] [Thread-4 (]: SQL status: DROP VIEW in 0.002 seconds
+[0m11:35:04.461545 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.002 seconds
+[0m11:35:04.461733 [debug] [Thread-3 (]: SQL status: DROP VIEW in 0.002 seconds
+[0m11:35:04.463117 [debug] [Thread-2 (]: On model.retail.stg_order_items: Close
+[0m11:35:04.463788 [debug] [Thread-4 (]: On model.retail.stg_products: Close
+[0m11:35:04.464480 [debug] [Thread-1 (]: On model.retail.stg_customers: Close
+[0m11:35:04.465102 [debug] [Thread-3 (]: On model.retail.stg_orders: Close
+[0m11:35:04.469094 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'e14e8a3e-a6a8-4cbe-8f4d-24dc6f7e348a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10fa05c10>]}
+[0m11:35:04.469513 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'e14e8a3e-a6a8-4cbe-8f4d-24dc6f7e348a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10fa101b0>]}
+[0m11:35:04.469756 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'e14e8a3e-a6a8-4cbe-8f4d-24dc6f7e348a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f868730>]}
+[0m11:35:04.470262 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'e14e8a3e-a6a8-4cbe-8f4d-24dc6f7e348a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c7ec690>]}
+[0m11:35:04.470115 [info ] [Thread-2 (]: 2 of 10 OK created sql view model staging.stg_order_items ...................... [[32mCREATE VIEW[0m in 0.11s]
+[0m11:35:04.470611 [info ] [Thread-4 (]: 4 of 10 OK created sql view model staging.stg_products ......................... [[32mCREATE VIEW[0m in 0.11s]
+[0m11:35:04.470840 [info ] [Thread-1 (]: 1 of 10 OK created sql view model staging.stg_customers ........................ [[32mCREATE VIEW[0m in 0.11s]
+[0m11:35:04.471535 [debug] [Thread-2 (]: Finished running node model.retail.stg_order_items
+[0m11:35:04.471791 [debug] [Thread-4 (]: Finished running node model.retail.stg_products
+[0m11:35:04.471131 [info ] [Thread-3 (]: 3 of 10 OK created sql view model staging.stg_orders ........................... [[32mCREATE VIEW[0m in 0.11s]
+[0m11:35:04.472050 [debug] [Thread-1 (]: Finished running node model.retail.stg_customers
+[0m11:35:04.472416 [debug] [Thread-3 (]: Finished running node model.retail.stg_orders
+[0m11:35:04.472800 [debug] [Thread-2 (]: Began running node model.retail.fct_orders
+[0m11:35:04.473126 [info ] [Thread-2 (]: 5 of 10 START sql table model marts.fct_orders ................................. [RUN]
+[0m11:35:04.473552 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.retail.stg_order_items, now model.retail.fct_orders)
+[0m11:35:04.473743 [debug] [Thread-2 (]: Began compiling node model.retail.fct_orders
+[0m11:35:04.475159 [debug] [Thread-2 (]: Writing injected SQL for node "model.retail.fct_orders"
+[0m11:35:04.475708 [debug] [Thread-2 (]: Began executing node model.retail.fct_orders
+[0m11:35:04.487283 [debug] [Thread-2 (]: Writing runtime sql for node "model.retail.fct_orders"
+[0m11:35:04.488028 [debug] [Thread-2 (]: Using postgres connection "model.retail.fct_orders"
+[0m11:35:04.488227 [debug] [Thread-2 (]: On model.retail.fct_orders: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.fct_orders"} */
+
+  
+    
+
+  create  table "retail"."marts"."fct_orders__dbt_tmp"
+  
+  
+    as
+  
+  (
+    with lines as (
+    select
+        order_id,
+        count(*)         as item_count,
+        sum(quantity)    as units,
+        sum(line_amount) as order_amount
+    from "retail"."staging"."stg_order_items"
+    group by order_id
+)
+
+select
+    o.order_id,
+    o.customer_id,
+    o.order_status,
+    o.currency,
+    o.ordered_at,
+    cast(o.ordered_at as date)                      as order_date,
+    coalesce(l.item_count, 0)                       as item_count,
+    coalesce(l.units, 0)                            as units,
+    coalesce(l.order_amount, 0)                     as order_amount,
+    o.order_status not in ('cancelled', 'returned') as is_revenue
+from "retail"."staging"."stg_orders" o
+left join lines l on l.order_id = o.order_id
+  );
+  
+[0m11:35:04.488401 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m11:35:04.545432 [debug] [Thread-2 (]: SQL status: SELECT 3000 in 0.057 seconds
+[0m11:35:04.549423 [debug] [Thread-2 (]: Using postgres connection "model.retail.fct_orders"
+[0m11:35:04.549679 [debug] [Thread-2 (]: On model.retail.fct_orders: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.fct_orders"} */
+alter table "retail"."marts"."fct_orders__dbt_tmp" rename to "fct_orders"
+[0m11:35:04.550665 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m11:35:04.551592 [debug] [Thread-2 (]: On model.retail.fct_orders: COMMIT
+[0m11:35:04.551818 [debug] [Thread-2 (]: Using postgres connection "model.retail.fct_orders"
+[0m11:35:04.551990 [debug] [Thread-2 (]: On model.retail.fct_orders: COMMIT
+[0m11:35:04.555267 [debug] [Thread-2 (]: SQL status: COMMIT in 0.003 seconds
+[0m11:35:04.556550 [debug] [Thread-2 (]: Applying DROP to: "retail"."marts"."fct_orders__dbt_backup"
+[0m11:35:04.558144 [debug] [Thread-2 (]: Using postgres connection "model.retail.fct_orders"
+[0m11:35:04.558439 [debug] [Thread-2 (]: On model.retail.fct_orders: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.fct_orders"} */
+drop table if exists "retail"."marts"."fct_orders__dbt_backup" cascade
+[0m11:35:04.559392 [debug] [Thread-2 (]: SQL status: DROP TABLE in 0.001 seconds
+[0m11:35:04.560354 [debug] [Thread-2 (]: On model.retail.fct_orders: Close
+[0m11:35:04.560828 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'e14e8a3e-a6a8-4cbe-8f4d-24dc6f7e348a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f53e660>]}
+[0m11:35:04.561191 [info ] [Thread-2 (]: 5 of 10 OK created sql table model marts.fct_orders ............................ [[32mSELECT 3000[0m in 0.09s]
+[0m11:35:04.561475 [debug] [Thread-2 (]: Finished running node model.retail.fct_orders
+[0m11:35:04.562097 [debug] [Thread-4 (]: Began running node test.retail.not_null_fct_orders_order_id.4e687af8d0
+[0m11:35:04.562425 [debug] [Thread-1 (]: Began running node test.retail.unique_fct_orders_order_id.523ddb6ce5
+[0m11:35:04.562693 [info ] [Thread-4 (]: 6 of 10 START test not_null_fct_orders_order_id ................................ [RUN]
+[0m11:35:04.562922 [info ] [Thread-1 (]: 7 of 10 START test unique_fct_orders_order_id .................................. [RUN]
+[0m11:35:04.563208 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.retail.stg_products, now test.retail.not_null_fct_orders_order_id.4e687af8d0)
+[0m11:35:04.563423 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.retail.stg_customers, now test.retail.unique_fct_orders_order_id.523ddb6ce5)
+[0m11:35:04.563600 [debug] [Thread-4 (]: Began compiling node test.retail.not_null_fct_orders_order_id.4e687af8d0
+[0m11:35:04.563770 [debug] [Thread-1 (]: Began compiling node test.retail.unique_fct_orders_order_id.523ddb6ce5
+[0m11:35:04.572423 [debug] [Thread-4 (]: Writing injected SQL for node "test.retail.not_null_fct_orders_order_id.4e687af8d0"
+[0m11:35:04.577793 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail.unique_fct_orders_order_id.523ddb6ce5"
+[0m11:35:04.578913 [debug] [Thread-1 (]: Began executing node test.retail.unique_fct_orders_order_id.523ddb6ce5
+[0m11:35:04.590315 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail.unique_fct_orders_order_id.523ddb6ce5"
+[0m11:35:04.590914 [debug] [Thread-4 (]: Began executing node test.retail.not_null_fct_orders_order_id.4e687af8d0
+[0m11:35:04.592099 [debug] [Thread-4 (]: Writing runtime sql for node "test.retail.not_null_fct_orders_order_id.4e687af8d0"
+[0m11:35:04.592721 [debug] [Thread-1 (]: Using postgres connection "test.retail.unique_fct_orders_order_id.523ddb6ce5"
+[0m11:35:04.593033 [debug] [Thread-4 (]: Using postgres connection "test.retail.not_null_fct_orders_order_id.4e687af8d0"
+[0m11:35:04.593259 [debug] [Thread-1 (]: On test.retail.unique_fct_orders_order_id.523ddb6ce5: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "test.retail.unique_fct_orders_order_id.523ddb6ce5"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    order_id as unique_field,
+    count(*) as n_records
+
+from "retail"."marts"."fct_orders"
+where order_id is not null
+group by order_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:35:04.593475 [debug] [Thread-4 (]: On test.retail.not_null_fct_orders_order_id.4e687af8d0: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "test.retail.not_null_fct_orders_order_id.4e687af8d0"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from "retail"."marts"."fct_orders"
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:35:04.593659 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:35:04.593817 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m11:35:04.604630 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.011 seconds
+[0m11:35:04.607548 [debug] [Thread-4 (]: On test.retail.not_null_fct_orders_order_id.4e687af8d0: ROLLBACK
+[0m11:35:04.608247 [debug] [Thread-4 (]: On test.retail.not_null_fct_orders_order_id.4e687af8d0: Close
+[0m11:35:04.608662 [info ] [Thread-4 (]: 6 of 10 PASS not_null_fct_orders_order_id ...................................... [[32mPASS[0m in 0.05s]
+[0m11:35:04.609008 [debug] [Thread-4 (]: Finished running node test.retail.not_null_fct_orders_order_id.4e687af8d0
+[0m11:35:04.635257 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.042 seconds
+[0m11:35:04.636304 [debug] [Thread-1 (]: On test.retail.unique_fct_orders_order_id.523ddb6ce5: ROLLBACK
+[0m11:35:04.638052 [debug] [Thread-1 (]: On test.retail.unique_fct_orders_order_id.523ddb6ce5: Close
+[0m11:35:04.638889 [info ] [Thread-1 (]: 7 of 10 PASS unique_fct_orders_order_id ........................................ [[32mPASS[0m in 0.08s]
+[0m11:35:04.639247 [debug] [Thread-1 (]: Finished running node test.retail.unique_fct_orders_order_id.523ddb6ce5
+[0m11:35:04.640208 [debug] [Thread-3 (]: Began running node model.retail.dim_customers
+[0m11:35:04.641531 [info ] [Thread-3 (]: 8 of 10 START sql table model marts.dim_customers .............................. [RUN]
+[0m11:35:04.642415 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.retail.stg_orders, now model.retail.dim_customers)
+[0m11:35:04.642890 [debug] [Thread-3 (]: Began compiling node model.retail.dim_customers
+[0m11:35:04.644640 [debug] [Thread-3 (]: Writing injected SQL for node "model.retail.dim_customers"
+[0m11:35:04.645150 [debug] [Thread-3 (]: Began executing node model.retail.dim_customers
+[0m11:35:04.646894 [debug] [Thread-3 (]: Writing runtime sql for node "model.retail.dim_customers"
+[0m11:35:04.647276 [debug] [Thread-3 (]: Using postgres connection "model.retail.dim_customers"
+[0m11:35:04.647466 [debug] [Thread-3 (]: On model.retail.dim_customers: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.dim_customers"} */
+
+  
+    
+
+  create  table "retail"."marts"."dim_customers__dbt_tmp"
+  
+  
+    as
+  
+  (
+    with orders as (
+    select
+        customer_id,
+        count(*)                                        as order_count,
+        sum(case when is_revenue then order_amount end) as lifetime_revenue,
+        min(ordered_at)                                 as first_order_at,
+        max(ordered_at)                                 as last_order_at
+    from "retail"."marts"."fct_orders"
+    group by customer_id
+)
+
+select
+    c.customer_id,
+    c.email,
+    c.country_code,
+    c.created_at,
+    coalesce(o.order_count, 0)      as order_count,
+    coalesce(o.lifetime_revenue, 0) as lifetime_revenue,
+    o.first_order_at,
+    o.last_order_at
+from "retail"."staging"."stg_customers" c
+left join orders o on o.customer_id = c.customer_id
+  );
+  
+[0m11:35:04.647640 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m11:35:04.669727 [debug] [Thread-3 (]: SQL status: SELECT 500 in 0.022 seconds
+[0m11:35:04.671366 [debug] [Thread-3 (]: Using postgres connection "model.retail.dim_customers"
+[0m11:35:04.671584 [debug] [Thread-3 (]: On model.retail.dim_customers: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.dim_customers"} */
+alter table "retail"."marts"."dim_customers__dbt_tmp" rename to "dim_customers"
+[0m11:35:04.672625 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m11:35:04.673424 [debug] [Thread-3 (]: On model.retail.dim_customers: COMMIT
+[0m11:35:04.673621 [debug] [Thread-3 (]: Using postgres connection "model.retail.dim_customers"
+[0m11:35:04.673788 [debug] [Thread-3 (]: On model.retail.dim_customers: COMMIT
+[0m11:35:04.674536 [debug] [Thread-3 (]: SQL status: COMMIT in 0.001 seconds
+[0m11:35:04.675495 [debug] [Thread-3 (]: Applying DROP to: "retail"."marts"."dim_customers__dbt_backup"
+[0m11:35:04.676474 [debug] [Thread-3 (]: Using postgres connection "model.retail.dim_customers"
+[0m11:35:04.676689 [debug] [Thread-3 (]: On model.retail.dim_customers: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.dim_customers"} */
+drop table if exists "retail"."marts"."dim_customers__dbt_backup" cascade
+[0m11:35:04.677428 [debug] [Thread-3 (]: SQL status: DROP TABLE in 0.001 seconds
+[0m11:35:04.678254 [debug] [Thread-3 (]: On model.retail.dim_customers: Close
+[0m11:35:04.678580 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'e14e8a3e-a6a8-4cbe-8f4d-24dc6f7e348a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ecb3410>]}
+[0m11:35:04.678925 [info ] [Thread-3 (]: 8 of 10 OK created sql table model marts.dim_customers ......................... [[32mSELECT 500[0m in 0.04s]
+[0m11:35:04.679208 [debug] [Thread-3 (]: Finished running node model.retail.dim_customers
+[0m11:35:04.679609 [debug] [Thread-2 (]: Began running node test.retail.not_null_dim_customers_customer_id.dd91cd1c8d
+[0m11:35:04.679836 [debug] [Thread-4 (]: Began running node test.retail.unique_dim_customers_customer_id.15c9f1e2fd
+[0m11:35:04.680011 [info ] [Thread-2 (]: 9 of 10 START test not_null_dim_customers_customer_id .......................... [RUN]
+[0m11:35:04.680221 [info ] [Thread-4 (]: 10 of 10 START test unique_dim_customers_customer_id ........................... [RUN]
+[0m11:35:04.680461 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.retail.fct_orders, now test.retail.not_null_dim_customers_customer_id.dd91cd1c8d)
+[0m11:35:04.680660 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.retail.not_null_fct_orders_order_id.4e687af8d0, now test.retail.unique_dim_customers_customer_id.15c9f1e2fd)
+[0m11:35:04.680841 [debug] [Thread-2 (]: Began compiling node test.retail.not_null_dim_customers_customer_id.dd91cd1c8d
+[0m11:35:04.681009 [debug] [Thread-4 (]: Began compiling node test.retail.unique_dim_customers_customer_id.15c9f1e2fd
+[0m11:35:04.684952 [debug] [Thread-2 (]: Writing injected SQL for node "test.retail.not_null_dim_customers_customer_id.dd91cd1c8d"
+[0m11:35:04.688840 [debug] [Thread-4 (]: Writing injected SQL for node "test.retail.unique_dim_customers_customer_id.15c9f1e2fd"
+[0m11:35:04.689409 [debug] [Thread-4 (]: Began executing node test.retail.unique_dim_customers_customer_id.15c9f1e2fd
+[0m11:35:04.689628 [debug] [Thread-2 (]: Began executing node test.retail.not_null_dim_customers_customer_id.dd91cd1c8d
+[0m11:35:04.690457 [debug] [Thread-4 (]: Writing runtime sql for node "test.retail.unique_dim_customers_customer_id.15c9f1e2fd"
+[0m11:35:04.691208 [debug] [Thread-2 (]: Writing runtime sql for node "test.retail.not_null_dim_customers_customer_id.dd91cd1c8d"
+[0m11:35:04.691812 [debug] [Thread-4 (]: Using postgres connection "test.retail.unique_dim_customers_customer_id.15c9f1e2fd"
+[0m11:35:04.692117 [debug] [Thread-4 (]: On test.retail.unique_dim_customers_customer_id.15c9f1e2fd: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "test.retail.unique_dim_customers_customer_id.15c9f1e2fd"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    customer_id as unique_field,
+    count(*) as n_records
+
+from "retail"."marts"."dim_customers"
+where customer_id is not null
+group by customer_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:35:04.692301 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m11:35:04.692557 [debug] [Thread-2 (]: Using postgres connection "test.retail.not_null_dim_customers_customer_id.dd91cd1c8d"
+[0m11:35:04.692760 [debug] [Thread-2 (]: On test.retail.not_null_dim_customers_customer_id.dd91cd1c8d: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "test.retail.not_null_dim_customers_customer_id.dd91cd1c8d"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select customer_id
+from "retail"."marts"."dim_customers"
+where customer_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:35:04.692969 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m11:35:04.777700 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.084 seconds
+[0m11:35:04.780514 [debug] [Thread-2 (]: On test.retail.not_null_dim_customers_customer_id.dd91cd1c8d: ROLLBACK
+[0m11:35:04.780801 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.088 seconds
+[0m11:35:04.781587 [debug] [Thread-4 (]: On test.retail.unique_dim_customers_customer_id.15c9f1e2fd: ROLLBACK
+[0m11:35:04.781785 [debug] [Thread-2 (]: On test.retail.not_null_dim_customers_customer_id.dd91cd1c8d: Close
+[0m11:35:04.782285 [debug] [Thread-4 (]: On test.retail.unique_dim_customers_customer_id.15c9f1e2fd: Close
+[0m11:35:04.782133 [info ] [Thread-2 (]: 9 of 10 PASS not_null_dim_customers_customer_id ................................ [[32mPASS[0m in 0.10s]
+[0m11:35:04.782901 [debug] [Thread-2 (]: Finished running node test.retail.not_null_dim_customers_customer_id.dd91cd1c8d
+[0m11:35:04.782665 [info ] [Thread-4 (]: 10 of 10 PASS unique_dim_customers_customer_id ................................. [[32mPASS[0m in 0.10s]
+[0m11:35:04.783233 [debug] [Thread-4 (]: Finished running node test.retail.unique_dim_customers_customer_id.15c9f1e2fd
+[0m11:35:04.783916 [debug] [MainThread]: On master: COMMIT
+[0m11:35:04.784084 [debug] [MainThread]: Using postgres connection "master"
+[0m11:35:04.784217 [debug] [MainThread]: On master: COMMIT
+[0m11:35:04.784336 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m11:35:04.793636 [debug] [MainThread]: SQL status: COMMIT in 0.009 seconds
+[0m11:35:04.793893 [debug] [MainThread]: On master: Close
+[0m11:35:04.794141 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m11:35:04.794271 [debug] [MainThread]: Connection 'test.retail.unique_fct_orders_order_id.523ddb6ce5' was properly closed.
+[0m11:35:04.794388 [debug] [MainThread]: Connection 'test.retail.not_null_dim_customers_customer_id.dd91cd1c8d' was properly closed.
+[0m11:35:04.794496 [debug] [MainThread]: Connection 'model.retail.dim_customers' was properly closed.
+[0m11:35:04.794597 [debug] [MainThread]: Connection 'test.retail.unique_dim_customers_customer_id.15c9f1e2fd' was properly closed.
+[0m11:35:04.794776 [info ] [MainThread]: 
+[0m11:35:04.794924 [info ] [MainThread]: Finished running 2 table models, 4 data tests, 4 view models in 0 hours 0 minutes and 0.74 seconds (0.74s).
+[0m11:35:04.795753 [debug] [MainThread]: Command end result
+[0m11:35:04.813592 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/hlabidi/soda-data-contracts/dbt/target/manifest.json
+[0m11:35:04.814855 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/hlabidi/soda-data-contracts/dbt/target/semantic_manifest.json
+[0m11:35:04.815814 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/hlabidi/soda-data-contracts/dbt/target/osi_document.json
+[0m11:35:04.819385 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/hlabidi/soda-data-contracts/dbt/target/run_results.json
+[0m11:35:04.819578 [info ] [MainThread]: 
+[0m11:35:04.819840 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m11:35:04.819998 [info ] [MainThread]: 
+[0m11:35:04.820211 [info ] [MainThread]: Done. PASS=10 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=10
+[0m11:35:04.820658 [debug] [MainThread]: Resource report: {"command_name": "build", "command_success": true, "command_wall_clock_time": 1.9720056, "process_in_blocks": "0", "process_kernel_time": 0.323031, "process_mem_max_rss": "192053248", "process_out_blocks": "0", "process_user_time": 2.051624}
+[0m11:35:04.821042 [debug] [MainThread]: Command `dbt build` succeeded at 11:35:04.820989 after 1.97 seconds
+[0m11:35:04.821249 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ceef830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f9fe570>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ebb7950>]}
+[0m11:35:04.821472 [debug] [MainThread]: Flushing usage events
+[0m11:35:05.331255 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:41:31.277252 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d1b5d30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e84f750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e84fb10>]}
+
+
+============================== 11:41:31.281858 | b4a6d717-3863-4051-8568-c6333b7e3274 ==============================
+[0m11:41:31.281858 [info ] [MainThread]: Running with dbt=1.12.8
+[0m11:41:31.282276 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'invocation_command': 'dbt build --profiles-dir .', 'indirect_selection': 'eager', 'debug': 'False', 'quiet': 'False', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'printer_width': '80', 'target_path': 'None', 'introspect': 'True', 'maximum_seed_size_mib': '1', 'log_cache_events': 'False', 'empty': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'write_json': 'True', 'profiles_dir': '.', 'log_path': '/Users/hlabidi/soda-data-contracts/dbt/logs', 'partial_parse': 'True', 'fail_fast': 'False', 'version_check': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'cache_selected_only': 'False'}
+[0m11:41:31.415581 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'b4a6d717-3863-4051-8568-c6333b7e3274', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d68a9e0>]}
+[0m11:41:31.449854 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'b4a6d717-3863-4051-8568-c6333b7e3274', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dca1d00>]}
+[0m11:41:31.450741 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m11:41:31.509183 [debug] [MainThread]: checksum: b2a552ac7b88b710c6da5c996f0c9f43b9854466400d457a3a8fabad643a5d4f, vars: {}, profile: retail, target: postgres, version: 1.12.8
+[0m11:41:31.639655 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m11:41:31.639912 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m11:41:31.640052 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m11:41:31.645010 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'b4a6d717-3863-4051-8568-c6333b7e3274', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f7fe450>]}
+[0m11:41:31.718316 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/hlabidi/soda-data-contracts/dbt/target/manifest.json
+[0m11:41:31.721257 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/hlabidi/soda-data-contracts/dbt/target/semantic_manifest.json
+[0m11:41:31.733865 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/hlabidi/soda-data-contracts/dbt/target/osi_document.json
+[0m11:41:31.754663 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'b4a6d717-3863-4051-8568-c6333b7e3274', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f9027b0>]}
+[0m11:41:31.755016 [info ] [MainThread]: Found 6 models, 4 data tests, 4 sources, 481 macros
+[0m11:41:31.756454 [info ] [MainThread]: 
+[0m11:41:31.756687 [info ] [MainThread]: Concurrency: 4 threads (target='postgres')
+[0m11:41:31.756954 [info ] [MainThread]: 
+[0m11:41:31.757330 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m11:41:31.759676 [debug] [ThreadPool]: Acquiring new postgres connection 'list_retail'
+[0m11:41:31.760651 [debug] [ThreadPool]: Acquiring new postgres connection 'list_retail'
+[0m11:41:31.810695 [debug] [ThreadPool]: Using postgres connection "list_retail"
+[0m11:41:31.810954 [debug] [ThreadPool]: Using postgres connection "list_retail"
+[0m11:41:31.811126 [debug] [ThreadPool]: On list_retail: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "connection_name": "list_retail"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m11:41:31.811280 [debug] [ThreadPool]: On list_retail: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "connection_name": "list_retail"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m11:41:31.811430 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:41:31.811566 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:41:31.864864 [debug] [ThreadPool]: SQL status: SELECT 7 in 0.053 seconds
+[0m11:41:31.865137 [debug] [ThreadPool]: SQL status: SELECT 7 in 0.054 seconds
+[0m11:41:31.865901 [debug] [ThreadPool]: On list_retail: Close
+[0m11:41:31.866556 [debug] [ThreadPool]: On list_retail: Close
+[0m11:41:31.868004 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_retail, now list_retail_marts)
+[0m11:41:31.871163 [debug] [ThreadPool]: Using postgres connection "list_retail_marts"
+[0m11:41:31.871693 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_retail, now list_retail_staging)
+[0m11:41:31.871897 [debug] [ThreadPool]: On list_retail_marts: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "connection_name": "list_retail_marts"} */
+select
+      'retail' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'marts'
+    union all
+    select
+      'retail' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'marts'
+    union all
+    select
+      'retail' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'marts'
+    union all
+    select distinct
+     'retail' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'marts'
+  
+[0m11:41:31.873379 [debug] [ThreadPool]: Using postgres connection "list_retail_staging"
+[0m11:41:31.873634 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m11:41:31.873814 [debug] [ThreadPool]: On list_retail_staging: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "connection_name": "list_retail_staging"} */
+select
+      'retail' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'staging'
+    union all
+    select
+      'retail' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'staging'
+    union all
+    select
+      'retail' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'staging'
+    union all
+    select distinct
+     'retail' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'staging'
+  
+[0m11:41:31.874075 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m11:41:31.892610 [debug] [ThreadPool]: SQL status: SELECT 0 in 0.018 seconds
+[0m11:41:31.892905 [debug] [ThreadPool]: SQL status: SELECT 2 in 0.019 seconds
+[0m11:41:31.893625 [debug] [ThreadPool]: On list_retail_staging: ROLLBACK
+[0m11:41:31.894248 [debug] [ThreadPool]: On list_retail_marts: ROLLBACK
+[0m11:41:31.895174 [debug] [ThreadPool]: On list_retail_staging: Close
+[0m11:41:31.895357 [debug] [ThreadPool]: On list_retail_marts: Close
+[0m11:41:31.898750 [debug] [MainThread]: Using postgres connection "master"
+[0m11:41:31.899058 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m11:41:31.899278 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:41:31.912172 [debug] [MainThread]: SQL status: SELECT 0 in 0.013 seconds
+[0m11:41:31.912983 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b4a6d717-3863-4051-8568-c6333b7e3274', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f99c670>]}
+[0m11:41:31.913264 [debug] [MainThread]: On master: ROLLBACK
+[0m11:41:31.913779 [debug] [MainThread]: On master: COMMIT
+[0m11:41:31.914003 [debug] [MainThread]: Using postgres connection "master"
+[0m11:41:31.914173 [debug] [MainThread]: On master: COMMIT
+[0m11:41:31.915257 [debug] [MainThread]: SQL status: COMMIT in 0.001 seconds
+[0m11:41:31.915468 [debug] [MainThread]: On master: Close
+[0m11:41:31.917797 [debug] [Thread-2 (]: Began running node model.retail.stg_order_items
+[0m11:41:31.918404 [debug] [Thread-1 (]: Began running node model.retail.stg_customers
+[0m11:41:31.918605 [debug] [Thread-4 (]: Began running node model.retail.stg_products
+[0m11:41:31.918215 [info ] [Thread-2 (]: 2 of 10 START sql view model staging.stg_order_items ........................... [RUN]
+[0m11:41:31.918811 [debug] [Thread-3 (]: Began running node model.retail.stg_orders
+[0m11:41:31.919072 [info ] [Thread-1 (]: 1 of 10 START sql view model staging.stg_customers ............................. [RUN]
+[0m11:41:31.919361 [info ] [Thread-4 (]: 4 of 10 START sql view model staging.stg_products .............................. [RUN]
+[0m11:41:31.919673 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_retail_staging, now model.retail.stg_order_items)
+[0m11:41:31.919916 [info ] [Thread-3 (]: 3 of 10 START sql view model staging.stg_orders ................................ [RUN]
+[0m11:41:31.920175 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_retail_marts, now model.retail.stg_customers)
+[0m11:41:31.920435 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.retail.stg_products'
+[0m11:41:31.920625 [debug] [Thread-2 (]: Began compiling node model.retail.stg_order_items
+[0m11:41:31.920888 [debug] [Thread-3 (]: Acquiring new postgres connection 'model.retail.stg_orders'
+[0m11:41:31.921085 [debug] [Thread-1 (]: Began compiling node model.retail.stg_customers
+[0m11:41:31.921272 [debug] [Thread-4 (]: Began compiling node model.retail.stg_products
+[0m11:41:31.925772 [debug] [Thread-2 (]: Writing injected SQL for node "model.retail.stg_order_items"
+[0m11:41:31.926062 [debug] [Thread-3 (]: Began compiling node model.retail.stg_orders
+[0m11:41:31.927106 [debug] [Thread-1 (]: Writing injected SQL for node "model.retail.stg_customers"
+[0m11:41:31.928099 [debug] [Thread-4 (]: Writing injected SQL for node "model.retail.stg_products"
+[0m11:41:31.929001 [debug] [Thread-3 (]: Writing injected SQL for node "model.retail.stg_orders"
+[0m11:41:31.929567 [debug] [Thread-1 (]: Began executing node model.retail.stg_customers
+[0m11:41:31.936106 [debug] [Thread-4 (]: Began executing node model.retail.stg_products
+[0m11:41:31.936339 [debug] [Thread-2 (]: Began executing node model.retail.stg_order_items
+[0m11:41:31.947718 [debug] [Thread-1 (]: Writing runtime sql for node "model.retail.stg_customers"
+[0m11:41:31.948007 [debug] [Thread-3 (]: Began executing node model.retail.stg_orders
+[0m11:41:31.949219 [debug] [Thread-4 (]: Writing runtime sql for node "model.retail.stg_products"
+[0m11:41:31.950237 [debug] [Thread-2 (]: Writing runtime sql for node "model.retail.stg_order_items"
+[0m11:41:31.951364 [debug] [Thread-3 (]: Writing runtime sql for node "model.retail.stg_orders"
+[0m11:41:31.951931 [debug] [Thread-1 (]: Using postgres connection "model.retail.stg_customers"
+[0m11:41:31.952143 [debug] [Thread-1 (]: On model.retail.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_customers"} */
+
+  create view "retail"."staging"."stg_customers__dbt_tmp"
+    
+    
+  as (
+    select
+    customer_id,
+    lower(trim(email))  as email,
+    upper(country_code) as country_code,
+    created_at
+from "retail"."raw"."customers"
+  );
+[0m11:41:31.952324 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:41:31.952653 [debug] [Thread-2 (]: Using postgres connection "model.retail.stg_order_items"
+[0m11:41:31.952863 [debug] [Thread-4 (]: Using postgres connection "model.retail.stg_products"
+[0m11:41:31.953059 [debug] [Thread-2 (]: On model.retail.stg_order_items: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_order_items"} */
+
+  create view "retail"."staging"."stg_order_items__dbt_tmp"
+    
+    
+  as (
+    select
+    order_item_id,
+    order_id,
+    product_id,
+    quantity,
+    unit_price,
+    quantity * unit_price as line_amount
+from "retail"."raw"."order_items"
+  );
+[0m11:41:31.953889 [debug] [Thread-4 (]: On model.retail.stg_products: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_products"} */
+
+  create view "retail"."staging"."stg_products__dbt_tmp"
+    
+    
+  as (
+    select product_id, sku, category, unit_price
+from "retail"."raw"."products"
+  );
+[0m11:41:31.954097 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m11:41:31.954282 [debug] [Thread-3 (]: Using postgres connection "model.retail.stg_orders"
+[0m11:41:31.954431 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m11:41:31.954681 [debug] [Thread-3 (]: On model.retail.stg_orders: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_orders"} */
+
+  create view "retail"."staging"."stg_orders__dbt_tmp"
+    
+    
+  as (
+    select order_id, customer_id, order_status, currency, ordered_at, loaded_at
+from "retail"."raw"."orders"
+  );
+[0m11:41:31.954906 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m11:41:31.965658 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.013 seconds
+[0m11:41:31.969277 [debug] [Thread-1 (]: Using postgres connection "model.retail.stg_customers"
+[0m11:41:31.969593 [debug] [Thread-4 (]: SQL status: CREATE VIEW in 0.015 seconds
+[0m11:41:31.969798 [debug] [Thread-1 (]: On model.retail.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_customers"} */
+alter table "retail"."staging"."stg_customers__dbt_tmp" rename to "stg_customers"
+[0m11:41:31.971039 [debug] [Thread-4 (]: Using postgres connection "model.retail.stg_products"
+[0m11:41:31.971281 [debug] [Thread-3 (]: SQL status: CREATE VIEW in 0.016 seconds
+[0m11:41:31.971490 [debug] [Thread-4 (]: On model.retail.stg_products: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_products"} */
+alter table "retail"."staging"."stg_products__dbt_tmp" rename to "stg_products"
+[0m11:41:31.972884 [debug] [Thread-3 (]: Using postgres connection "model.retail.stg_orders"
+[0m11:41:31.973100 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.002 seconds
+[0m11:41:31.973263 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 0.019 seconds
+[0m11:41:31.973475 [debug] [Thread-3 (]: On model.retail.stg_orders: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_orders"} */
+alter table "retail"."staging"."stg_orders__dbt_tmp" rename to "stg_orders"
+[0m11:41:31.979996 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.007 seconds
+[0m11:41:31.982290 [debug] [Thread-1 (]: On model.retail.stg_customers: COMMIT
+[0m11:41:31.983428 [debug] [Thread-2 (]: Using postgres connection "model.retail.stg_order_items"
+[0m11:41:31.984126 [debug] [Thread-4 (]: On model.retail.stg_products: COMMIT
+[0m11:41:31.984336 [debug] [Thread-1 (]: Using postgres connection "model.retail.stg_customers"
+[0m11:41:31.984476 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m11:41:31.984627 [debug] [Thread-2 (]: On model.retail.stg_order_items: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_order_items"} */
+alter table "retail"."staging"."stg_order_items__dbt_tmp" rename to "stg_order_items"
+[0m11:41:31.984782 [debug] [Thread-4 (]: Using postgres connection "model.retail.stg_products"
+[0m11:41:31.984916 [debug] [Thread-1 (]: On model.retail.stg_customers: COMMIT
+[0m11:41:31.985602 [debug] [Thread-3 (]: On model.retail.stg_orders: COMMIT
+[0m11:41:31.985950 [debug] [Thread-4 (]: On model.retail.stg_products: COMMIT
+[0m11:41:31.986245 [debug] [Thread-3 (]: Using postgres connection "model.retail.stg_orders"
+[0m11:41:31.986574 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m11:41:31.987115 [debug] [Thread-3 (]: On model.retail.stg_orders: COMMIT
+[0m11:41:31.988756 [debug] [Thread-2 (]: On model.retail.stg_order_items: COMMIT
+[0m11:41:31.988991 [debug] [Thread-1 (]: SQL status: COMMIT in 0.003 seconds
+[0m11:41:31.989164 [debug] [Thread-4 (]: SQL status: COMMIT in 0.003 seconds
+[0m11:41:31.989330 [debug] [Thread-2 (]: Using postgres connection "model.retail.stg_order_items"
+[0m11:41:31.992487 [debug] [Thread-1 (]: Applying DROP to: "retail"."staging"."stg_customers__dbt_backup"
+[0m11:41:31.992731 [debug] [Thread-3 (]: SQL status: COMMIT in 0.004 seconds
+[0m11:41:31.993433 [debug] [Thread-4 (]: Applying DROP to: "retail"."staging"."stg_products__dbt_backup"
+[0m11:41:31.993604 [debug] [Thread-2 (]: On model.retail.stg_order_items: COMMIT
+[0m11:41:31.995644 [debug] [Thread-1 (]: Using postgres connection "model.retail.stg_customers"
+[0m11:41:31.996318 [debug] [Thread-3 (]: Applying DROP to: "retail"."staging"."stg_orders__dbt_backup"
+[0m11:41:31.996588 [debug] [Thread-4 (]: Using postgres connection "model.retail.stg_products"
+[0m11:41:31.996773 [debug] [Thread-1 (]: On model.retail.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_customers"} */
+drop view if exists "retail"."staging"."stg_customers__dbt_backup" cascade
+[0m11:41:31.997096 [debug] [Thread-3 (]: Using postgres connection "model.retail.stg_orders"
+[0m11:41:31.997293 [debug] [Thread-4 (]: On model.retail.stg_products: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_products"} */
+drop view if exists "retail"."staging"."stg_products__dbt_backup" cascade
+[0m11:41:31.997526 [debug] [Thread-3 (]: On model.retail.stg_orders: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_orders"} */
+drop view if exists "retail"."staging"."stg_orders__dbt_backup" cascade
+[0m11:41:31.997727 [debug] [Thread-2 (]: SQL status: COMMIT in 0.001 seconds
+[0m11:41:31.997935 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m11:41:31.998654 [debug] [Thread-2 (]: Applying DROP to: "retail"."staging"."stg_order_items__dbt_backup"
+[0m11:41:31.999903 [debug] [Thread-1 (]: On model.retail.stg_customers: Close
+[0m11:41:32.000086 [debug] [Thread-4 (]: SQL status: DROP VIEW in 0.002 seconds
+[0m11:41:32.000249 [debug] [Thread-3 (]: SQL status: DROP VIEW in 0.002 seconds
+[0m11:41:32.000526 [debug] [Thread-2 (]: Using postgres connection "model.retail.stg_order_items"
+[0m11:41:32.001284 [debug] [Thread-4 (]: On model.retail.stg_products: Close
+[0m11:41:32.002425 [debug] [Thread-3 (]: On model.retail.stg_orders: Close
+[0m11:41:32.002910 [debug] [Thread-2 (]: On model.retail.stg_order_items: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.stg_order_items"} */
+drop view if exists "retail"."staging"."stg_order_items__dbt_backup" cascade
+[0m11:41:32.003648 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b4a6d717-3863-4051-8568-c6333b7e3274', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10fc02000>]}
+[0m11:41:32.003899 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b4a6d717-3863-4051-8568-c6333b7e3274', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f9956d0>]}
+[0m11:41:32.004338 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b4a6d717-3863-4051-8568-c6333b7e3274', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10fe2c1b0>]}
+[0m11:41:32.004534 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.001 seconds
+[0m11:41:32.004196 [info ] [Thread-1 (]: 1 of 10 OK created sql view model staging.stg_customers ........................ [[32mCREATE VIEW[0m in 0.08s]
+[0m11:41:32.004838 [info ] [Thread-4 (]: 4 of 10 OK created sql view model staging.stg_products ......................... [[32mCREATE VIEW[0m in 0.08s]
+[0m11:41:32.005137 [info ] [Thread-3 (]: 3 of 10 OK created sql view model staging.stg_orders ........................... [[32mCREATE VIEW[0m in 0.08s]
+[0m11:41:32.005937 [debug] [Thread-2 (]: On model.retail.stg_order_items: Close
+[0m11:41:32.006246 [debug] [Thread-1 (]: Finished running node model.retail.stg_customers
+[0m11:41:32.006510 [debug] [Thread-4 (]: Finished running node model.retail.stg_products
+[0m11:41:32.006763 [debug] [Thread-3 (]: Finished running node model.retail.stg_orders
+[0m11:41:32.007074 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b4a6d717-3863-4051-8568-c6333b7e3274', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10fe14870>]}
+[0m11:41:32.007519 [info ] [Thread-2 (]: 2 of 10 OK created sql view model staging.stg_order_items ...................... [[32mCREATE VIEW[0m in 0.09s]
+[0m11:41:32.007787 [debug] [Thread-2 (]: Finished running node model.retail.stg_order_items
+[0m11:41:32.008092 [debug] [Thread-1 (]: Began running node model.retail.fct_orders
+[0m11:41:32.008348 [info ] [Thread-1 (]: 5 of 10 START sql table model marts.fct_orders ................................. [RUN]
+[0m11:41:32.008611 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.retail.stg_customers, now model.retail.fct_orders)
+[0m11:41:32.008803 [debug] [Thread-1 (]: Began compiling node model.retail.fct_orders
+[0m11:41:32.010053 [debug] [Thread-1 (]: Writing injected SQL for node "model.retail.fct_orders"
+[0m11:41:32.010559 [debug] [Thread-1 (]: Began executing node model.retail.fct_orders
+[0m11:41:32.022212 [debug] [Thread-1 (]: Writing runtime sql for node "model.retail.fct_orders"
+[0m11:41:32.023234 [debug] [Thread-1 (]: Using postgres connection "model.retail.fct_orders"
+[0m11:41:32.023473 [debug] [Thread-1 (]: On model.retail.fct_orders: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.fct_orders"} */
+
+  
+    
+
+  create  table "retail"."marts"."fct_orders__dbt_tmp"
+  
+  
+    as
+  
+  (
+    with lines as (
+    select
+        order_id,
+        count(*)         as item_count,
+        sum(quantity)    as units,
+        sum(line_amount) as order_amount
+    from "retail"."staging"."stg_order_items"
+    group by order_id
+)
+
+select
+    o.order_id,
+    o.customer_id,
+    o.order_status,
+    o.currency,
+    o.ordered_at,
+    cast(o.ordered_at as date)                      as order_date,
+    coalesce(l.item_count, 0)                       as item_count,
+    coalesce(l.units, 0)                            as units,
+    coalesce(l.order_amount, 0)                     as order_amount,
+    o.order_status not in ('cancelled', 'returned') as is_revenue
+from "retail"."staging"."stg_orders" o
+left join lines l on l.order_id = o.order_id
+  );
+  
+[0m11:41:32.023656 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:41:32.057738 [debug] [Thread-1 (]: SQL status: SELECT 3000 in 0.034 seconds
+[0m11:41:32.062027 [debug] [Thread-1 (]: Using postgres connection "model.retail.fct_orders"
+[0m11:41:32.062293 [debug] [Thread-1 (]: On model.retail.fct_orders: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.fct_orders"} */
+alter table "retail"."marts"."fct_orders" rename to "fct_orders__dbt_backup"
+[0m11:41:32.063157 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m11:41:32.064360 [debug] [Thread-1 (]: Using postgres connection "model.retail.fct_orders"
+[0m11:41:32.064561 [debug] [Thread-1 (]: On model.retail.fct_orders: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.fct_orders"} */
+alter table "retail"."marts"."fct_orders__dbt_tmp" rename to "fct_orders"
+[0m11:41:32.065128 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m11:41:32.067186 [debug] [Thread-1 (]: On model.retail.fct_orders: COMMIT
+[0m11:41:32.067415 [debug] [Thread-1 (]: Using postgres connection "model.retail.fct_orders"
+[0m11:41:32.067598 [debug] [Thread-1 (]: On model.retail.fct_orders: COMMIT
+[0m11:41:32.069514 [debug] [Thread-1 (]: SQL status: COMMIT in 0.002 seconds
+[0m11:41:32.070420 [debug] [Thread-1 (]: Applying DROP to: "retail"."marts"."fct_orders__dbt_backup"
+[0m11:41:32.071828 [debug] [Thread-1 (]: Using postgres connection "model.retail.fct_orders"
+[0m11:41:32.072068 [debug] [Thread-1 (]: On model.retail.fct_orders: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.fct_orders"} */
+drop table if exists "retail"."marts"."fct_orders__dbt_backup" cascade
+[0m11:41:32.074734 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.002 seconds
+[0m11:41:32.076107 [debug] [Thread-1 (]: On model.retail.fct_orders: Close
+[0m11:41:32.076508 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b4a6d717-3863-4051-8568-c6333b7e3274', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10fca7950>]}
+[0m11:41:32.076877 [info ] [Thread-1 (]: 5 of 10 OK created sql table model marts.fct_orders ............................ [[32mSELECT 3000[0m in 0.07s]
+[0m11:41:32.077191 [debug] [Thread-1 (]: Finished running node model.retail.fct_orders
+[0m11:41:32.077580 [debug] [Thread-3 (]: Began running node test.retail.unique_fct_orders_order_id.523ddb6ce5
+[0m11:41:32.077802 [debug] [Thread-4 (]: Began running node test.retail.not_null_fct_orders_order_id.4e687af8d0
+[0m11:41:32.078046 [info ] [Thread-3 (]: 7 of 10 START test unique_fct_orders_order_id .................................. [RUN]
+[0m11:41:32.078361 [info ] [Thread-4 (]: 6 of 10 START test not_null_fct_orders_order_id ................................ [RUN]
+[0m11:41:32.078657 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.retail.stg_orders, now test.retail.unique_fct_orders_order_id.523ddb6ce5)
+[0m11:41:32.078886 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.retail.stg_products, now test.retail.not_null_fct_orders_order_id.4e687af8d0)
+[0m11:41:32.079078 [debug] [Thread-3 (]: Began compiling node test.retail.unique_fct_orders_order_id.523ddb6ce5
+[0m11:41:32.079259 [debug] [Thread-4 (]: Began compiling node test.retail.not_null_fct_orders_order_id.4e687af8d0
+[0m11:41:32.086119 [debug] [Thread-3 (]: Writing injected SQL for node "test.retail.unique_fct_orders_order_id.523ddb6ce5"
+[0m11:41:32.092527 [debug] [Thread-4 (]: Writing injected SQL for node "test.retail.not_null_fct_orders_order_id.4e687af8d0"
+[0m11:41:32.093670 [debug] [Thread-3 (]: Began executing node test.retail.unique_fct_orders_order_id.523ddb6ce5
+[0m11:41:32.093903 [debug] [Thread-4 (]: Began executing node test.retail.not_null_fct_orders_order_id.4e687af8d0
+[0m11:41:32.104871 [debug] [Thread-3 (]: Writing runtime sql for node "test.retail.unique_fct_orders_order_id.523ddb6ce5"
+[0m11:41:32.105906 [debug] [Thread-4 (]: Writing runtime sql for node "test.retail.not_null_fct_orders_order_id.4e687af8d0"
+[0m11:41:32.106378 [debug] [Thread-3 (]: Using postgres connection "test.retail.unique_fct_orders_order_id.523ddb6ce5"
+[0m11:41:32.106591 [debug] [Thread-4 (]: Using postgres connection "test.retail.not_null_fct_orders_order_id.4e687af8d0"
+[0m11:41:32.106774 [debug] [Thread-3 (]: On test.retail.unique_fct_orders_order_id.523ddb6ce5: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "test.retail.unique_fct_orders_order_id.523ddb6ce5"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    order_id as unique_field,
+    count(*) as n_records
+
+from "retail"."marts"."fct_orders"
+where order_id is not null
+group by order_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:41:32.106968 [debug] [Thread-4 (]: On test.retail.not_null_fct_orders_order_id.4e687af8d0: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "test.retail.not_null_fct_orders_order_id.4e687af8d0"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from "retail"."marts"."fct_orders"
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:41:32.107136 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m11:41:32.107311 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m11:41:32.116653 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.009 seconds
+[0m11:41:32.118177 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.011 seconds
+[0m11:41:32.119738 [debug] [Thread-4 (]: On test.retail.not_null_fct_orders_order_id.4e687af8d0: ROLLBACK
+[0m11:41:32.120526 [debug] [Thread-3 (]: On test.retail.unique_fct_orders_order_id.523ddb6ce5: ROLLBACK
+[0m11:41:32.120809 [debug] [Thread-4 (]: On test.retail.not_null_fct_orders_order_id.4e687af8d0: Close
+[0m11:41:32.121349 [debug] [Thread-3 (]: On test.retail.unique_fct_orders_order_id.523ddb6ce5: Close
+[0m11:41:32.121193 [info ] [Thread-4 (]: 6 of 10 PASS not_null_fct_orders_order_id ...................................... [[32mPASS[0m in 0.04s]
+[0m11:41:32.121927 [debug] [Thread-4 (]: Finished running node test.retail.not_null_fct_orders_order_id.4e687af8d0
+[0m11:41:32.121694 [info ] [Thread-3 (]: 7 of 10 PASS unique_fct_orders_order_id ........................................ [[32mPASS[0m in 0.04s]
+[0m11:41:32.122277 [debug] [Thread-3 (]: Finished running node test.retail.unique_fct_orders_order_id.523ddb6ce5
+[0m11:41:32.123111 [debug] [Thread-2 (]: Began running node model.retail.dim_customers
+[0m11:41:32.123494 [info ] [Thread-2 (]: 8 of 10 START sql table model marts.dim_customers .............................. [RUN]
+[0m11:41:32.123896 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.retail.stg_order_items, now model.retail.dim_customers)
+[0m11:41:32.124082 [debug] [Thread-2 (]: Began compiling node model.retail.dim_customers
+[0m11:41:32.125288 [debug] [Thread-2 (]: Writing injected SQL for node "model.retail.dim_customers"
+[0m11:41:32.125764 [debug] [Thread-2 (]: Began executing node model.retail.dim_customers
+[0m11:41:32.127546 [debug] [Thread-2 (]: Writing runtime sql for node "model.retail.dim_customers"
+[0m11:41:32.127991 [debug] [Thread-2 (]: Using postgres connection "model.retail.dim_customers"
+[0m11:41:32.128187 [debug] [Thread-2 (]: On model.retail.dim_customers: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.dim_customers"} */
+
+  
+    
+
+  create  table "retail"."marts"."dim_customers__dbt_tmp"
+  
+  
+    as
+  
+  (
+    with orders as (
+    select
+        customer_id,
+        count(*)                                        as order_count,
+        sum(case when is_revenue then order_amount end) as lifetime_revenue,
+        min(ordered_at)                                 as first_order_at,
+        max(ordered_at)                                 as last_order_at
+    from "retail"."marts"."fct_orders"
+    group by customer_id
+)
+
+select
+    c.customer_id,
+    c.email,
+    c.country_code,
+    c.created_at,
+    coalesce(o.order_count, 0)      as order_count,
+    coalesce(o.lifetime_revenue, 0) as lifetime_revenue,
+    o.first_order_at,
+    o.last_order_at
+from "retail"."staging"."stg_customers" c
+left join orders o on o.customer_id = c.customer_id
+  );
+  
+[0m11:41:32.128367 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m11:41:32.141789 [debug] [Thread-2 (]: SQL status: SELECT 500 in 0.013 seconds
+[0m11:41:32.143302 [debug] [Thread-2 (]: Using postgres connection "model.retail.dim_customers"
+[0m11:41:32.143527 [debug] [Thread-2 (]: On model.retail.dim_customers: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.dim_customers"} */
+alter table "retail"."marts"."dim_customers" rename to "dim_customers__dbt_backup"
+[0m11:41:32.144358 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m11:41:32.145572 [debug] [Thread-2 (]: Using postgres connection "model.retail.dim_customers"
+[0m11:41:32.145768 [debug] [Thread-2 (]: On model.retail.dim_customers: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.dim_customers"} */
+alter table "retail"."marts"."dim_customers__dbt_tmp" rename to "dim_customers"
+[0m11:41:32.146253 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m11:41:32.147003 [debug] [Thread-2 (]: On model.retail.dim_customers: COMMIT
+[0m11:41:32.147174 [debug] [Thread-2 (]: Using postgres connection "model.retail.dim_customers"
+[0m11:41:32.147324 [debug] [Thread-2 (]: On model.retail.dim_customers: COMMIT
+[0m11:41:32.147968 [debug] [Thread-2 (]: SQL status: COMMIT in 0.000 seconds
+[0m11:41:32.148730 [debug] [Thread-2 (]: Applying DROP to: "retail"."marts"."dim_customers__dbt_backup"
+[0m11:41:32.149022 [debug] [Thread-2 (]: Using postgres connection "model.retail.dim_customers"
+[0m11:41:32.149188 [debug] [Thread-2 (]: On model.retail.dim_customers: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "model.retail.dim_customers"} */
+drop table if exists "retail"."marts"."dim_customers__dbt_backup" cascade
+[0m11:41:32.150637 [debug] [Thread-2 (]: SQL status: DROP TABLE in 0.001 seconds
+[0m11:41:32.151326 [debug] [Thread-2 (]: On model.retail.dim_customers: Close
+[0m11:41:32.151638 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b4a6d717-3863-4051-8568-c6333b7e3274', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ef1ea50>]}
+[0m11:41:32.151960 [info ] [Thread-2 (]: 8 of 10 OK created sql table model marts.dim_customers ......................... [[32mSELECT 500[0m in 0.03s]
+[0m11:41:32.152238 [debug] [Thread-2 (]: Finished running node model.retail.dim_customers
+[0m11:41:32.152574 [debug] [Thread-4 (]: Began running node test.retail.unique_dim_customers_customer_id.15c9f1e2fd
+[0m11:41:32.152775 [debug] [Thread-1 (]: Began running node test.retail.not_null_dim_customers_customer_id.dd91cd1c8d
+[0m11:41:32.152967 [info ] [Thread-4 (]: 10 of 10 START test unique_dim_customers_customer_id ........................... [RUN]
+[0m11:41:32.153208 [info ] [Thread-1 (]: 9 of 10 START test not_null_dim_customers_customer_id .......................... [RUN]
+[0m11:41:32.153470 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.retail.not_null_fct_orders_order_id.4e687af8d0, now test.retail.unique_dim_customers_customer_id.15c9f1e2fd)
+[0m11:41:32.153675 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.retail.fct_orders, now test.retail.not_null_dim_customers_customer_id.dd91cd1c8d)
+[0m11:41:32.153870 [debug] [Thread-4 (]: Began compiling node test.retail.unique_dim_customers_customer_id.15c9f1e2fd
+[0m11:41:32.154059 [debug] [Thread-1 (]: Began compiling node test.retail.not_null_dim_customers_customer_id.dd91cd1c8d
+[0m11:41:32.159852 [debug] [Thread-4 (]: Writing injected SQL for node "test.retail.unique_dim_customers_customer_id.15c9f1e2fd"
+[0m11:41:32.162915 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail.not_null_dim_customers_customer_id.dd91cd1c8d"
+[0m11:41:32.163420 [debug] [Thread-1 (]: Began executing node test.retail.not_null_dim_customers_customer_id.dd91cd1c8d
+[0m11:41:32.163619 [debug] [Thread-4 (]: Began executing node test.retail.unique_dim_customers_customer_id.15c9f1e2fd
+[0m11:41:32.164357 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail.not_null_dim_customers_customer_id.dd91cd1c8d"
+[0m11:41:32.165044 [debug] [Thread-4 (]: Writing runtime sql for node "test.retail.unique_dim_customers_customer_id.15c9f1e2fd"
+[0m11:41:32.165422 [debug] [Thread-1 (]: Using postgres connection "test.retail.not_null_dim_customers_customer_id.dd91cd1c8d"
+[0m11:41:32.165613 [debug] [Thread-4 (]: Using postgres connection "test.retail.unique_dim_customers_customer_id.15c9f1e2fd"
+[0m11:41:32.165792 [debug] [Thread-1 (]: On test.retail.not_null_dim_customers_customer_id.dd91cd1c8d: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "test.retail.not_null_dim_customers_customer_id.dd91cd1c8d"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select customer_id
+from "retail"."marts"."dim_customers"
+where customer_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:41:32.165979 [debug] [Thread-4 (]: On test.retail.unique_dim_customers_customer_id.15c9f1e2fd: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "retail", "target_name": "postgres", "node_id": "test.retail.unique_dim_customers_customer_id.15c9f1e2fd"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    customer_id as unique_field,
+    count(*) as n_records
+
+from "retail"."marts"."dim_customers"
+where customer_id is not null
+group by customer_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m11:41:32.166157 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:41:32.166310 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m11:41:32.175399 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.009 seconds
+[0m11:41:32.175706 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.009 seconds
+[0m11:41:32.176674 [debug] [Thread-1 (]: On test.retail.not_null_dim_customers_customer_id.dd91cd1c8d: ROLLBACK
+[0m11:41:32.177451 [debug] [Thread-4 (]: On test.retail.unique_dim_customers_customer_id.15c9f1e2fd: ROLLBACK
+[0m11:41:32.178300 [debug] [Thread-1 (]: On test.retail.not_null_dim_customers_customer_id.dd91cd1c8d: Close
+[0m11:41:32.178479 [debug] [Thread-4 (]: On test.retail.unique_dim_customers_customer_id.15c9f1e2fd: Close
+[0m11:41:32.178811 [info ] [Thread-1 (]: 9 of 10 PASS not_null_dim_customers_customer_id ................................ [[32mPASS[0m in 0.03s]
+[0m11:41:32.179344 [debug] [Thread-1 (]: Finished running node test.retail.not_null_dim_customers_customer_id.dd91cd1c8d
+[0m11:41:32.179057 [info ] [Thread-4 (]: 10 of 10 PASS unique_dim_customers_customer_id ................................. [[32mPASS[0m in 0.03s]
+[0m11:41:32.179746 [debug] [Thread-4 (]: Finished running node test.retail.unique_dim_customers_customer_id.15c9f1e2fd
+[0m11:41:32.180446 [debug] [MainThread]: On master: COMMIT
+[0m11:41:32.180611 [debug] [MainThread]: Using postgres connection "master"
+[0m11:41:32.180740 [debug] [MainThread]: On master: COMMIT
+[0m11:41:32.180861 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m11:41:32.190256 [debug] [MainThread]: SQL status: COMMIT in 0.009 seconds
+[0m11:41:32.190590 [debug] [MainThread]: On master: Close
+[0m11:41:32.190929 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m11:41:32.191181 [debug] [MainThread]: Connection 'test.retail.not_null_dim_customers_customer_id.dd91cd1c8d' was properly closed.
+[0m11:41:32.191328 [debug] [MainThread]: Connection 'model.retail.dim_customers' was properly closed.
+[0m11:41:32.191455 [debug] [MainThread]: Connection 'test.retail.unique_dim_customers_customer_id.15c9f1e2fd' was properly closed.
+[0m11:41:32.191572 [debug] [MainThread]: Connection 'test.retail.unique_fct_orders_order_id.523ddb6ce5' was properly closed.
+[0m11:41:32.191764 [info ] [MainThread]: 
+[0m11:41:32.192001 [info ] [MainThread]: Finished running 2 table models, 4 data tests, 4 view models in 0 hours 0 minutes and 0.43 seconds (0.43s).
+[0m11:41:32.193104 [debug] [MainThread]: Command end result
+[0m11:41:32.211663 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/hlabidi/soda-data-contracts/dbt/target/manifest.json
+[0m11:41:32.212930 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/hlabidi/soda-data-contracts/dbt/target/semantic_manifest.json
+[0m11:41:32.213920 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/hlabidi/soda-data-contracts/dbt/target/osi_document.json
+[0m11:41:32.217668 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/hlabidi/soda-data-contracts/dbt/target/run_results.json
+[0m11:41:32.217841 [info ] [MainThread]: 
+[0m11:41:32.218024 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m11:41:32.218159 [info ] [MainThread]: 
+[0m11:41:32.218309 [info ] [MainThread]: Done. PASS=10 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=10
+[0m11:41:32.218629 [debug] [MainThread]: Resource report: {"command_name": "build", "command_success": true, "command_wall_clock_time": 1.0213844, "process_in_blocks": "0", "process_kernel_time": 0.255333, "process_mem_max_rss": "146456576", "process_out_blocks": "0", "process_user_time": 1.382233}
+[0m11:41:32.218857 [debug] [MainThread]: Command `dbt build` succeeded at 11:41:32.218814 after 1.02 seconds
+[0m11:41:32.219042 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dd67b30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e9bb7d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e62cdd0>]}
+[0m11:41:32.219211 [debug] [MainThread]: Flushing usage events
+[0m11:41:32.729961 [debug] [MainThread]: An error was encountered while trying to flush usage events

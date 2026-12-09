@@ -1,0 +1,11 @@
+[project]
+name = "soda-data-contracts"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "dbt-postgres>=1.9,<1.12",
+    "psycopg2-binary>=2.9.13",
+    "pyyaml>=6.0.4",
+    "soda-core==4.33.0",
+    "soda-postgres==4.33.0",
+]

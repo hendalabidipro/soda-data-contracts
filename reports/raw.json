@@ -1,0 +1,131 @@
+{
+  "layer": "raw",
+  "contracts": [
+    {
+      "contract": "soda/contracts/raw/customers.yml",
+      "checks": 8,
+      "failed": 1
+    },
+    {
+      "contract": "soda/contracts/raw/order_items.yml",
+      "checks": 9,
+      "failed": 2
+    },
+    {
+      "contract": "soda/contracts/raw/orders.yml",
+      "checks": 8,
+      "failed": 5
+    },
+    {
+      "contract": "soda/contracts/raw/products.yml",
+      "checks": 6,
+      "failed": 0
+    }
+  ],
+  "failed_checks": [
+    {
+      "contract": "soda/contracts/raw/customers.yml",
+      "dataset": "customers",
+      "column": "email",
+      "check": "email is unique",
+      "owner": "CRM team",
+      "purpose": "two accounts with one email usually means a missed CRM merge",
+      "severity": "medium",
+      "diagnostics": {
+        "duplicate_count": 1,
+        "duplicate_percent": 0.2
+      }
+    },
+    {
+      "contract": "soda/contracts/raw/order_items.yml",
+      "dataset": "order_items",
+      "column": "product_id",
+      "check": "every line points to an existing product",
+      "owner": "catalogue team",
+      "purpose": "lines with an unknown product can't be reported by category",
+      "severity": "high",
+      "diagnostics": {
+        "invalid_count": 1,
+        "invalid_percent": 0.014
+      }
+    },
+    {
+      "contract": "soda/contracts/raw/order_items.yml",
+      "dataset": "order_items",
+      "column": "quantity",
+      "check": "quantity is between 1 and 100",
+      "owner": "order-service team",
+      "purpose": "returns are a status, never a negative quantity",
+      "severity": "high",
+      "diagnostics": {
+        "invalid_count": 1,
+        "invalid_percent": 0.014
+      }
+    },
+    {
+      "contract": "soda/contracts/raw/orders.yml",
+      "dataset": "orders",
+      "column": "order_id",
+      "check": "order_id is unique",
+      "owner": "order-service team",
+      "purpose": "a duplicated order would be counted twice in revenue",
+      "severity": "critical",
+      "diagnostics": {
+        "duplicate_count": 2,
+        "duplicate_percent": 0.067
+      }
+    },
+    {
+      "contract": "soda/contracts/raw/orders.yml",
+      "dataset": "orders",
+      "column": "customer_id",
+      "check": "every order has a customer",
+      "owner": "order-service team",
+      "purpose": "orders without a customer can't be attributed in reporting",
+      "severity": "high",
+      "diagnostics": {
+        "missing_count": 2,
+        "missing_percent": 0.067
+      }
+    },
+    {
+      "contract": "soda/contracts/raw/orders.yml",
+      "dataset": "orders",
+      "column": "order_status",
+      "check": "order_status uses the agreed codes",
+      "owner": "order-service team",
+      "purpose": "revenue logic excludes cancelled and returned orders by status code",
+      "severity": "high",
+      "diagnostics": {
+        "invalid_count": 1,
+        "invalid_percent": 0.033
+      }
+    },
+    {
+      "contract": "soda/contracts/raw/orders.yml",
+      "dataset": "orders",
+      "column": "currency",
+      "check": "currency is EUR or GBP",
+      "owner": "finance data team",
+      "purpose": "only EUR and GBP have FX conversion configured downstream",
+      "severity": "high",
+      "diagnostics": {
+        "invalid_count": 1,
+        "invalid_percent": 0.033
+      }
+    },
+    {
+      "contract": "soda/contracts/raw/orders.yml",
+      "dataset": "orders",
+      "column": null,
+      "check": "orders loaded in the last 6 hours",
+      "owner": "data engineering",
+      "purpose": "reports must not be published on a stale feed",
+      "severity": "high",
+      "diagnostics": {
+        "freshness_in_hours": 48.002
+      }
+    }
+  ],
+  "errors": []
+}

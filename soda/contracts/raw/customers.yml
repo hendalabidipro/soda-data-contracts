@@ -1,0 +1,68 @@
+dataset: retail_pg/retail/raw/customers
+
+columns:
+  - name: customer_id
+    data_type: integer
+    checks:
+      - missing:
+          name: customer_id is never null
+          attributes:
+            owner: CRM team
+            purpose: primary key of the customer dimension
+            severity: critical
+      - duplicate:
+          name: customer_id is unique
+          attributes:
+            owner: CRM team
+            purpose: a duplicated key would fan out joins from orders
+            severity: critical
+  - name: email
+    data_type: character varying
+    checks:
+      - missing:
+          name: every customer has an email
+          attributes:
+            owner: CRM team
+            purpose: email is the contact key for marketing and support
+            severity: medium
+      - duplicate:
+          name: email is unique
+          attributes:
+            owner: CRM team
+            purpose: two accounts with one email usually means a missed CRM merge
+            severity: medium
+      - invalid:
+          name: email looks like an email
+          valid_format:
+            name: email
+            regex: '^[^@\s]+@[^@\s]+\.[^@\s]+$'
+          attributes:
+            owner: CRM team
+            purpose: malformed emails bounce and pollute contact metrics
+            severity: medium
+  - name: country_code
+    data_type: character
+    checks:
+      - invalid:
+          name: country_code is a market we sell in
+          valid_values: [FR, DE, ES, IT, BE, NL, PT, GB]
+          attributes:
+            owner: CRM team
+            purpose: country drives VAT and market reporting
+            severity: high
+  - name: created_at
+    data_type: timestamp with time zone
+
+checks:
+  - schema:
+      name: customers schema matches the contract
+      attributes:
+        owner: data engineering
+        purpose: catch structural changes before dbt runs
+        severity: critical
+  - row_count:
+      name: customers feed is not empty
+      attributes:
+        owner: data engineering
+        purpose: an empty extract usually means the export failed silently
+        severity: critical

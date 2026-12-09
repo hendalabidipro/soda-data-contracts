@@ -1,0 +1,83 @@
+dataset: retail_pg/retail/raw/order_items
+
+columns:
+  - name: order_item_id
+    data_type: integer
+    checks:
+      - missing:
+          name: order_item_id is never null
+          attributes:
+            owner: order-service team
+            purpose: primary key of the line
+            severity: critical
+      - duplicate:
+          name: order_item_id is unique
+          attributes:
+            owner: order-service team
+            purpose: a duplicated line would inflate order amounts
+            severity: critical
+  - name: order_id
+    data_type: integer
+    checks:
+      - missing:
+          name: every line belongs to an order
+          attributes:
+            owner: order-service team
+            purpose: orphan lines would be dropped from order amounts
+            severity: high
+      - invalid:
+          name: every line points to an existing order
+          valid_reference_data:
+            dataset: retail_pg/retail/raw/orders
+            column: order_id
+          attributes:
+            owner: order-service team
+            purpose: referential integrity between lines and orders
+            severity: high
+  - name: product_id
+    data_type: integer
+    checks:
+      - invalid:
+          name: every line points to an existing product
+          valid_reference_data:
+            dataset: retail_pg/retail/raw/products
+            column: product_id
+          attributes:
+            owner: catalogue team
+            purpose: lines with an unknown product can't be reported by category
+            severity: high
+  - name: quantity
+    data_type: integer
+    checks:
+      - invalid:
+          name: quantity is between 1 and 100
+          valid_min: 1
+          valid_max: 100
+          attributes:
+            owner: order-service team
+            purpose: returns are a status, never a negative quantity
+            severity: high
+  - name: unit_price
+    data_type: numeric
+    checks:
+      - invalid:
+          name: unit_price is positive
+          valid_min: 0.01
+          attributes:
+            owner: catalogue team
+            purpose: a zero or negative price would understate revenue
+            severity: high
+
+checks:
+  - schema:
+      name: order_items schema matches the contract
+      attributes:
+        owner: data engineering
+        purpose: catch structural changes before dbt runs
+        severity: critical
+  - row_count:
+      name: order_items feed is not empty
+      attributes:
+        owner: data engineering
+        purpose: an empty extract usually means the export failed silently
+        severity: critical

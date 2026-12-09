@@ -1,0 +1,12 @@
+{
+  "layer": "marts",
+  "contracts": [
+    {
+      "contract": "soda/contracts/marts/fct_orders.yml",
+      "checks": 6,
+      "failed": 0
+    }
+  ],
+  "failed_checks": [],
+  "errors": []
+}

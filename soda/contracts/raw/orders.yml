@@ -1,0 +1,75 @@
+dataset: retail_pg/retail/raw/orders
+
+columns:
+  - name: order_id
+    data_type: integer
+    checks:
+      - missing:
+          name: order_id is never null
+          attributes:
+            owner: order-service team
+            purpose: primary key used by every downstream join
+            severity: critical
+      - duplicate:
+          name: order_id is unique
+          attributes:
+            owner: order-service team
+            purpose: a duplicated order would be counted twice in revenue
+            severity: critical
+  - name: customer_id
+    data_type: integer
+    checks:
+      - missing:
+          name: every order has a customer
+          attributes:
+            owner: order-service team
+            purpose: orders without a customer can't be attributed in reporting
+            severity: high
+  - name: order_status
+    data_type: character varying
+    checks:
+      - invalid:
+          name: order_status uses the agreed codes
+          valid_values: [placed, shipped, delivered, cancelled, returned]
+          attributes:
+            owner: order-service team
+            purpose: revenue logic excludes cancelled and returned orders by status code
+            severity: high
+  - name: currency
+    data_type: character
+    checks:
+      - invalid:
+          name: currency is EUR or GBP
+          valid_values: [EUR, GBP]
+          attributes:
+            owner: finance data team
+            purpose: only EUR and GBP have FX conversion configured downstream
+            severity: high
+  - name: ordered_at
+    data_type: timestamp with time zone
+  - name: loaded_at
+    data_type: timestamp with time zone
+
+checks:
+  - schema:
+      name: orders schema matches the contract
+      attributes:
+        owner: data engineering
+        purpose: catch a renamed, dropped or retyped column before dbt runs
+        severity: critical
+  - row_count:
+      name: orders feed is not empty
+      attributes:
+        owner: data engineering
+        purpose: an empty extract usually means the export failed silently
+        severity: critical
+  - freshness:
+      name: orders loaded in the last 6 hours
+      column: loaded_at
+      threshold:
+        unit: hour
+        must_be_less_than: 6
+      attributes:
+        owner: data engineering
+        purpose: reports must not be published on a stale feed
+        severity: high
